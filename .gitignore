@@ -9,6 +9,7 @@ generate_part2_pdf.py
 
 # Documentation - for local reference only
 README_PART2.md
+CONEXION_PARTE_I_II.md
 
 # Verification scripts
 verify_pdf.py
