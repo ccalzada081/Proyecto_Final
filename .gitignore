@@ -1,0 +1,29 @@
+# PDFs - only for local delivery
+Proyecto_Final.pdf
+Proyecto_Final_Parte_II.pdf
+Proyecto_Final_consolidado.pdf
+
+# PDF generation scripts - not part of project functionality
+generate_part2_pdf.py
+
+# Documentation - for local reference only
+README_PART2.md
+
+# Verification scripts
+verify_pdf.py
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Virtual environments
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
